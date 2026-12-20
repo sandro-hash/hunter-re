@@ -1,8 +1,9 @@
+
 const RESULTS_KEY = "pulse-hunt-results";
 
 export function readResults() {
   try {
-    const results = JSON.parse(window.localStorage.getItem("pulse-hunt-result"));
+    const results = JSON.parse(window.localStorage.getItem(RESULTS_KEY));
 
     if (
       results &&

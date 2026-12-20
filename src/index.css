@@ -55,6 +55,11 @@
   box-shadow: 0 0 19px #55edc353, inset 0 0 0 3px #e1fff14d;
 }
 
+.target-cell.target-blue {
+  background: linear-gradient(145deg, #a5e4ff, #42a9f5);
+  box-shadow: 0 0 19px #42a9f553, inset 0 0 0 3px #e1f5ff4d;
+}
+
 .play-icon {
   width: 0;
   height: 0;

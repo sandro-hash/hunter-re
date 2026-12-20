@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./components/layout/Layout.jsx";
@@ -8,12 +9,13 @@ import ResultsPage from "./pages/ResultsPage.jsx";
 import RulesPage from "./pages/RulesPage.jsx";
 
 export default function App() {
-  const [savedResults] = useState(readResults);
+  const [savedResults, setSavedResults] = useState(readResults);
   const [completedResults, setCompletedResults] = useState(null);
 
   useEffect(() => {
     if (completedResults) {
       saveResults(completedResults);
+      setSavedResults(completedResults);
     }
   }, [completedResults]);
 
@@ -22,8 +24,9 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<HomePage />} />
+
           <Route
-            path="/hehe"
+            path="game"
             element={
               <GamePage
                 savedBest={savedResults?.personalBest ?? 0}
@@ -31,10 +34,16 @@ export default function App() {
               />
             }
           />
-          <Route path="/bug" element={<RulesPage />} />
+
+          <Route path="rules" element={<RulesPage />} />
+
           <Route
-            path="/hmm"
-            element={<ResultsPage results={completedResults ?? savedResults} />}
+            path="results"
+            element={
+              <ResultsPage
+                results={completedResults ?? savedResults}
+              />
+            }
           />
         </Route>
       </Routes>

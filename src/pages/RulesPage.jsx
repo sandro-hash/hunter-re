@@ -2,8 +2,8 @@ import Button from "../components/common/Button.jsx";
 
 const rules = [
   { title: "Find the pulse", description: "Click or tap the highlighted target, or press Enter or Space." },
-  { title: "Collect points", description: "Each hit earns 10 points and moves the target to a new cell." },
-  { title: "Watch the clock", description: "You have 30 seconds to hit as many targets as you can." },
+  { title: "Collect points", description: "Each hit earns 20 points and moves the target to a new cell." },
+  { title: "Watch the clock", description: "You have 15 seconds to hit as many targets as you can." },
   { title: "Aim for a high score", description: "Try to beat your personal best each round." },
 ];
 
